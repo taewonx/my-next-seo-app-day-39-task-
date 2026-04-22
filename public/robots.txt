@@ -1,0 +1,12 @@
+# 1. 모든 로봇에게 적용 (*)
+User-agent: *
+
+# 2. 모든 페이지 수집을 허용함
+Allow: /
+
+# 3. 보안이 중요한 페이지는 수집을 금지 (예시)
+Disallow: /admin
+Disallow: /private
+
+# 4. 사이트맵 위치를 알려줌 (내 도메인으로 수정 필요)
+Sitemap: http://localhost:3000/sitemap.xml
